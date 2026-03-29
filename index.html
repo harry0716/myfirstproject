@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Snake Game</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="app">
+      <h1>Snake Game</h1>
+
+      <section class="scoreboard" aria-label="分數板">
+        <p>目前分數：<span id="score">0</span></p>
+        <p>最高分：<span id="highScore">0</span></p>
+      </section>
+
+      <section class="game-wrapper" aria-label="遊戲區域">
+        <canvas id="gameCanvas" width="400" height="400" role="img" aria-label="Snake Game 畫布"></canvas>
+
+        <div id="gameOverOverlay" class="overlay hidden" aria-live="polite">
+          <div class="overlay-card">
+            <h2>遊戲結束</h2>
+            <p>最終分數：<span id="finalScore">0</span></p>
+            <button id="restartBtn" type="button">重新開始</button>
+          </div>
+        </div>
+      </section>
+
+      <p class="hint">操作：方向鍵或 WASD</p>
+    </main>
+
+    <script type="module" src="src/game.js"></script>
+  </body>
+</html>
